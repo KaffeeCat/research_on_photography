@@ -1,0 +1,468 @@
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+
+\geometry{left=1.8cm,right=1.8cm,top=2.2cm,bottom=2.2cm}
+\hypersetup{colorlinks=true,linkcolor=black!70!blue}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{M4/3 松下 \& 奥林巴斯镜头参数对比}
+\fancyhead[R]{\thepage}
+\setlength{\headheight}{14.5pt}
+\definecolor{ownedrow}{RGB}{255,236,179}
+
+\title{\textbf{Micro Four Thirds 镜头参数对比}\\松下（Panasonic）与奥林巴斯 / OM System}
+\author{原生卡口镜头汇编（不含第三方）}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文汇编松下与奥林巴斯（含 OM System）已发布的主流 Micro Four Thirds 原生镜头，按定焦 / 变焦分类列出焦距、最大光圈、等效全画幅焦距、最近对焦距离、重量、光学防抖（OIS）与防滴防尘等关键参数，并按常见购机角色做横向对比。数据以厂商标称与公开规格汇总为主，个别代际/地区差异可能存在；第三方镜头（Sigma、老蛙、唯卓士等）不在本文范围。
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{说明}
+\begin{itemize}[leftmargin=1.6em]
+  \item \textbf{等效焦距}：M4/3 裁切系数按 $\times 2$ 换算。
+  \item \textbf{等效虚化光圈}：粗略按真实光圈 $\times 2$ 估计相对全画幅的景深观感（不改变实际进光量）。本长表为控宽未逐列展开，可在 CSV 中查看。
+  \item \textbf{最近对焦}：单位米（m），变焦镜头通常取广角端或厂家标称最近值。
+  \item \textbf{重量}：克（g），多为不含前后盖 / 遮光罩的标称重量。
+  \item \textbf{OIS}：镜头光学防抖；奥巴多数依赖机身 IBIS。
+  \item \textbf{防滴}：厂家宣称的防尘防滴（或更高）密封。
+  \item \textbf{已有装备高亮}：浅黄底纹 + 加粗，备注含「已有」。同一型号多代（如 14/25mm f1.4、45--200）一并标出，便于对照。
+  \item 完整机器可读数据见同目录 \texttt{pana\_oly\_m43\_lenses.csv}。
+\end{itemize}
+
+\subsection{个人已有镜头标注范围}
+\noindent\textbf{本文表内已高亮（松下 / 奥巴原生）：}
+\begin{itemize}[leftmargin=1.6em]
+  \item Lumix 12--60mm f/3.5--5.6（套装级）
+  \item Lumix 12--32mm f/3.5--5.6
+  \item Lumix 45--200mm f/4--5.6（含一代 / 二代条目）
+  \item Lumix 14mm f/2.5（含一代 / 二代条目）
+  \item Lumix DG 25mm f/1.4（含一代 / 二代条目）
+\end{itemize}
+
+\noindent\textbf{已有但属第三方、不在本官方表内：}
+\begin{itemize}[leftmargin=1.6em]
+  \item 唯卓士 42.5mm f/1.7
+  \item 七工匠 35mm f/1.4（手动）
+  \item 星耀 10mm f/5.6（手动）
+  \item 七工匠 60mm f/2.8（微距）
+\end{itemize}
+
+\noindent 收录统计：松下 45 支；奥林巴斯 / OM 42 支；合计 87 支；其中表内高亮已有约 8 条。
+
+\section{松下镜头}
+\subsection{松下定焦}
+\label{pana-primes}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{松下定焦参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Pana & Fisheye 8mm f/3.5 & 2010 & 8 & f/3.5 & 16 & 0.10 & 165 & — & — & 鱼眼 \\
+Pana & Summilux 9mm f/1.7 & 2022 & 9 & f/1.7 & 18 & 0.095 & 130 & — & Y & 暗光超广 \\
+Pana & Summilux 12mm f/1.4 & 2016 & 12 & f/1.4 & 24 & 0.20 & 335 & — & Y &  \\
+\rowcolor{ownedrow}
+Pana & \textbf{14mm f/2.5} & 2010 & 14 & f/2.5 & 28 & 0.18 & 55 & — & — & \textbf{一代；已有} \\
+\rowcolor{ownedrow}
+Pana & \textbf{14mm f/2.5 II} & 2014 & 14 & f/2.5 & 28 & 0.18 & 55 & — & — & \textbf{已有} \\
+Pana & Summilux 15mm f/1.7 & 2014 & 15 & f/1.7 & 30 & 0.20 & 115 & — & — &  \\
+Pana & 20mm f/1.7 & 2009 & 20 & f/1.7 & 40 & 0.20 & 100 & — & — & 一代 \\
+Pana & 20mm f/1.7 II & 2013 & 20 & f/1.7 & 40 & 0.20 & 87 & — & — & 饼干 \\
+\rowcolor{ownedrow}
+Pana & \textbf{Summilux 25mm f/1.4} & 2011 & 25 & f/1.4 & 50 & 0.30 & 200 & — & — & \textbf{一代；已有} \\
+\rowcolor{ownedrow}
+Pana & \textbf{Summilux 25mm f/1.4 II} & 2019 & 25 & f/1.4 & 50 & 0.30 & 205 & — & Y & \textbf{已有} \\
+Pana & 25mm f/1.7 & 2015 & 25 & f/1.7 & 50 & 0.25 & 125 & — & — &  \\
+Pana & Macro 30mm f/2.8 & 2015 & 30 & f/2.8 & 60 & 0.105 & 180 & Y & — & 1:1 微距 \\
+Pana & Nocticron 42.5mm f/1.2 & 2014 & 42.5 & f/1.2 & 85 & 0.50 & 425 & Y & — & 人像旗舰 \\
+Pana & 42.5mm f/1.7 & 2015 & 42.5 & f/1.7 & 85 & 0.31 & 130 & Y & — &  \\
+Pana & Macro-Elmarit 45mm f/2.8 & 2009 & 45 & f/2.8 & 90 & 0.15 & 225 & Y & — & 1:1 微距 \\
+Pana & Elmarit 200mm f/2.8 & 2017 & 200 & f/2.8 & 400 & 1.15 & 1245 & Y & Y & 含 1.4x 增距 \\
+\end{longtable}
+\end{center}
+
+\subsection{松下变焦}
+\label{pana-zooms}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{松下变焦参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Pana & 7-14mm f/4 & 2009 & 7-14 & f/4 & 14-28 & 0.25 & 300 & — & — & 超广 \\
+Pana & Vario-Elmarit 8-18mm f/2.8-4 & 2017 & 8-18 & f/2.8-4 & 16-36 & 0.23 & 315 & — & Y &  \\
+Pana & Vario-Summilux 10-25mm f/1.7 & 2019 & 10-25 & f/1.7 & 20-50 & 0.28 & 690 & — & Y & 恒定大光圈 \\
+\rowcolor{ownedrow}
+Pana & \textbf{12-32mm f/3.5-5.6} & 2013 & 12-32 & f/3.5-5.6 & 24-64 & 0.20 & 70 & Y & — & \textbf{饼干变焦；已有} \\
+Pana & 12-35mm f/2.8 & 2012 & 12-35 & f/2.8 & 24-70 & 0.25 & 305 & Y & Y & 一代 \\
+Pana & 12-35mm f/2.8 II & 2017 & 12-35 & f/2.8 & 24-70 & 0.25 & 305 & Y & Y &  \\
+Pana & Vario-Elmarit 12-35mm f/2.8 ASPH Power O.I.S. & 2022 & 12-35 & f/2.8 & 24-70 & 0.15 & 316 & Y & Y & 三代 DG \\
+Pana & Vario-Elmarit 12-60mm f/2.8-4 & 2017 & 12-60 & f/2.8-4 & 24-120 & 0.20 & 320 & Y & Y &  \\
+\rowcolor{ownedrow}
+Pana & \textbf{12-60mm f/3.5-5.6} & 2016 & 12-60 & f/3.5-5.6 & 24-120 & 0.20 & 210 & Y & Y & \textbf{套装级；已有} \\
+Pana & 14-42mm f/3.5-5.6 & 2010 & 14-42 & f/3.5-5.6 & 28-84 & 0.30 & 165 & Y & — & 早期套头 \\
+Pana & 14-42mm f/3.5-5.6 II & 2013 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 110 & Y & — &  \\
+Pana & PZ 14-42mm f/3.5-5.6 & 2011 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 95 & Y & — & 电动变焦 \\
+Pana & 14-45mm f/3.5-5.6 & 2008 & 14-45 & f/3.5-5.6 & 28-90 & 0.30 & 195 & Y & — & 初代套头 \\
+Pana & HD 14-140mm f/4-5.8 & 2009 & 14-140 & f/4-5.8 & 28-280 & 0.50 & 460 & Y & — & 早期高倍 \\
+Pana & 14-140mm f/3.5-5.6 & 2013 & 14-140 & f/3.5-5.6 & 28-280 & 0.30 & 265 & Y & — & 一代 \\
+Pana & 14-140mm f/3.5-5.6 II & 2019 & 14-140 & f/3.5-5.6 & 28-280 & 0.30 & 265 & Y & Y &  \\
+Pana & Vario-Summilux 25-50mm f/1.7 & 2021 & 25-50 & f/1.7 & 50-100 & 0.28 & 654 & — & Y & 恒定大光圈 \\
+Pana & 35-100mm f/2.8 & 2012 & 35-100 & f/2.8 & 70-200 & 0.85 & 360 & Y & Y & 一代 \\
+Pana & 35-100mm f/2.8 II & 2017 & 35-100 & f/2.8 & 70-200 & 0.85 & 357 & Y & Y &  \\
+Pana & 35-100mm f/4-5.6 & 2014 & 35-100 & f/4-5.6 & 70-200 & 0.90 & 135 & Y & — & 轻便中长焦 \\
+Pana & 45-150mm f/4-5.6 & 2012 & 45-150 & f/4-5.6 & 90-300 & 0.90 & 200 & Y & — &  \\
+Pana & PZ 45-175mm f/4-5.6 & 2011 & 45-175 & f/4-5.6 & 90-350 & 0.90 & 210 & Y & — & 电动变焦 \\
+\rowcolor{ownedrow}
+Pana & \textbf{45-200mm f/4-5.6} & 2008 & 45-200 & f/4-5.6 & 90-400 & 1.00 & 380 & Y & — & \textbf{一代；已有} \\
+\rowcolor{ownedrow}
+Pana & \textbf{45-200mm f/4-5.6 II} & 2017 & 45-200 & f/4-5.6 & 90-400 & 1.00 & 370 & Y & Y & \textbf{已有} \\
+Pana & Vario-Elmarit 50-200mm f/2.8-4 & 2018 & 50-200 & f/2.8-4 & 100-400 & 0.75 & 655 & Y & Y &  \\
+Pana & 100-300mm f/4-5.6 & 2010 & 100-300 & f/4-5.6 & 200-600 & 1.50 & 520 & Y & — & 一代 \\
+Pana & 100-300mm f/4-5.6 II & 2017 & 100-300 & f/4-5.6 & 200-600 & 1.50 & 520 & Y & Y &  \\
+Pana & Vario-Elmar 100-400mm f/4-6.3 & 2016 & 100-400 & f/4-6.3 & 200-800 & 1.30 & 985 & Y & Y & 一代 \\
+Pana & Vario-Elmar 100-400mm f/4-6.3 II & 2023 & 100-400 & f/4-6.3 & 200-800 & 1.30 & 985 & Y & Y & 二代 \\
+\end{longtable}
+\end{center}
+
+
+\section{奥林巴斯 / OM System 镜头}
+\subsection{奥林巴斯 / OM 定焦}
+\label{oly-primes}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{奥林巴斯 / OM 定焦参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+OM/Oly & 8mm f/1.8 Fisheye PRO & 2015 & 8 & f/1.8 & 16 & 0.12 & 315 & — & Y & 鱼眼 PRO \\
+OM/Oly & Body Cap 9mm f/8 Fisheye & 2014 & 9 & f/8 & 18 & 0.20 & 30 & — & — & 机身盖镜头 \\
+OM/Oly & 12mm f/2 & 2011 & 12 & f/2 & 24 & 0.20 & 130 & — & — &  \\
+OM/Oly & Body Cap 15mm f/8 & 2012 & 15 & f/8 & 30 & 0.30 & 22 & — & — & 机身盖镜头 \\
+OM/Oly & 17mm f/2.8 Pancake & 2009 & 17 & f/2.8 & 34 & 0.20 & 71 & — & — & 早期饼干 \\
+OM/Oly & 17mm f/1.8 & 2012 & 17 & f/1.8 & 34 & 0.25 & 120 & — & — &  \\
+OM/Oly & 17mm f/1.2 PRO & 2017 & 17 & f/1.2 & 34 & 0.20 & 390 & — & Y &  \\
+OM/Oly & 20mm f/1.4 PRO & 2021 & 20 & f/1.4 & 40 & 0.25 & 247 & — & Y &  \\
+OM/Oly & 25mm f/1.8 & 2014 & 25 & f/1.8 & 50 & 0.24 & 136 & — & — &  \\
+OM/Oly & 25mm f/1.2 PRO & 2016 & 25 & f/1.2 & 50 & 0.30 & 410 & — & Y &  \\
+OM/Oly & 30mm f/3.5 Macro & 2016 & 30 & f/3.5 & 60 & 0.095 & 128 & — & — & 1.25x 微距 \\
+OM/Oly & 45mm f/1.8 & 2011 & 45 & f/1.8 & 90 & 0.50 & 116 & — & — &  \\
+OM/Oly & 45mm f/1.2 PRO & 2017 & 45 & f/1.2 & 90 & 0.50 & 410 & — & Y &  \\
+OM/Oly & 60mm f/2.8 Macro & 2012 & 60 & f/2.8 & 120 & 0.19 & 185 & — & Y & 1:1 微距 \\
+OM/Oly & 75mm f/1.8 & 2012 & 75 & f/1.8 & 150 & 0.84 & 305 & — & — &  \\
+OM/Oly & 90mm f/3.5 Macro IS PRO & 2023 & 90 & f/3.5 & 180 & 0.224 & 453 & Y & Y & 2:1 微距 \\
+OM/Oly & 300mm f/4 IS PRO & 2016 & 300 & f/4 & 600 & 1.40 & 1475 & Y & Y &  \\
+\end{longtable}
+\end{center}
+
+\subsection{奥林巴斯 / OM 变焦}
+\label{oly-zooms}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{奥林巴斯 / OM 变焦参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+OM/Oly & 7-14mm f/2.8 PRO & 2015 & 7-14 & f/2.8 & 14-28 & 0.20 & 534 & — & Y &  \\
+OM/Oly & 8-25mm f/4 PRO & 2021 & 8-25 & f/4 & 16-50 & 0.23 & 411 & — & Y &  \\
+OM/Oly & 9-18mm f/4-5.6 & 2010 & 9-18 & f/4-5.6 & 18-36 & 0.25 & 155 & — & — & 一代 \\
+OM/Oly & 9-18mm f/4-5.6 II & 2024 & 9-18 & f/4-5.6 & 18-36 & 0.25 & 154 & — & — & 二代 \\
+OM/Oly & 12-40mm f/2.8 PRO & 2013 & 12-40 & f/2.8 & 24-80 & 0.20 & 382 & — & Y & 一代 \\
+OM/Oly & 12-40mm f/2.8 PRO II & 2022 & 12-40 & f/2.8 & 24-80 & 0.20 & 382 & — & Y &  \\
+OM/Oly & 12-45mm f/4 PRO & 2020 & 12-45 & f/4 & 24-90 & 0.12 & 254 & — & Y &  \\
+OM/Oly & 12-50mm f/3.5-6.3 EZ & 2011 & 12-50 & f/3.5-6.3 & 24-100 & 0.20 & 211 & — & Y & 电动/微距模式 \\
+OM/Oly & 12-100mm f/4 IS PRO & 2016 & 12-100 & f/4 & 24-200 & 0.15 & 561 & Y & Y &  \\
+OM/Oly & 12-200mm f/3.5-6.3 & 2019 & 12-200 & f/3.5-6.3 & 24-400 & 0.22 & 455 & — & Y & 高倍变焦 \\
+OM/Oly & 14-42mm f/3.5-5.6 & 2009 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 150 & — & — & 初代套头 \\
+OM/Oly & 14-42mm f/3.5-5.6 II & 2010 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 112 & — & — &  \\
+OM/Oly & 14-42mm f/3.5-5.6 II R & 2011 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 112 & — & — &  \\
+OM/Oly & 14-42mm f/3.5-5.6 EZ & 2014 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 91 & — & — & 电动饼干 \\
+OM/Oly & 14-150mm f/4-5.6 & 2010 & 14-150 & f/4-5.6 & 28-300 & 0.50 & 280 & — & — & 一代 \\
+OM/Oly & 14-150mm f/4-5.6 II & 2015 & 14-150 & f/4-5.6 & 28-300 & 0.50 & 284 & — & Y &  \\
+OM/Oly & 40-150mm f/4-5.6 & 2010 & 40-150 & f/4-5.6 & 80-300 & 0.90 & 190 & — & — & 一代 \\
+OM/Oly & 40-150mm f/4-5.6 R & 2011 & 40-150 & f/4-5.6 & 80-300 & 0.90 & 190 & — & — &  \\
+OM/Oly & 40-150mm f/2.8 PRO & 2014 & 40-150 & f/2.8 & 80-300 & 0.70 & 760 & — & Y & 不含脚架环约重 \\
+OM/Oly & 40-150mm f/4 PRO & 2022 & 40-150 & f/4 & 80-300 & 0.70 & 382 & — & Y &  \\
+OM/Oly & 50-200mm f/2.8 IS PRO & 2024 & 50-200 & f/2.8 & 100-400 & 0.78 & 1075 & Y & Y & 不含脚架环 \\
+OM/Oly & 75-300mm f/4.8-6.7 & 2010 & 75-300 & f/4.8-6.7 & 150-600 & 0.90 & 430 & — & — & 一代 \\
+OM/Oly & 75-300mm f/4.8-6.7 II & 2013 & 75-300 & f/4.8-6.7 & 150-600 & 0.90 & 423 & — & — &  \\
+OM/Oly & 100-400mm f/5-6.3 IS & 2020 & 100-400 & f/5-6.3 & 200-800 & 1.30 & 1120 & Y & Y &  \\
+OM/Oly & 150-400mm f/4.5 TC1.25x IS PRO & 2020 & 150-400 & f/4.5 & 300-800 & 1.30 & 1875 & Y & Y & 内置 1.25x \\
+\end{longtable}
+\end{center}
+
+
+\section{按拍摄角色横向对比}
+\subsection{超广变焦（约 7–18mm）}
+\label{role-1}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{超广变焦（约 7–18mm）参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Pana & 7-14mm f/4 & 2009 & 7-14 & f/4 & 14-28 & 0.25 & 300 & — & — & 超广 \\
+OM/Oly & 7-14mm f/2.8 PRO & 2015 & 7-14 & f/2.8 & 14-28 & 0.20 & 534 & — & Y &  \\
+Pana & Vario-Elmarit 8-18mm f/2.8-4 & 2017 & 8-18 & f/2.8-4 & 16-36 & 0.23 & 315 & — & Y &  \\
+OM/Oly & 8-25mm f/4 PRO & 2021 & 8-25 & f/4 & 16-50 & 0.23 & 411 & — & Y &  \\
+OM/Oly & 9-18mm f/4-5.6 & 2010 & 9-18 & f/4-5.6 & 18-36 & 0.25 & 155 & — & — & 一代 \\
+OM/Oly & 9-18mm f/4-5.6 II & 2024 & 9-18 & f/4-5.6 & 18-36 & 0.25 & 154 & — & — & 二代 \\
+\end{longtable}
+\end{center}
+\subsection{标准变焦（约 12–60 / 12–45 一带）}
+\label{role-2}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{标准变焦（约 12–60 / 12–45 一带）参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\rowcolor{ownedrow}
+Pana & \textbf{12-32mm f/3.5-5.6} & 2013 & 12-32 & f/3.5-5.6 & 24-64 & 0.20 & 70 & Y & — & \textbf{饼干变焦；已有} \\
+Pana & 12-35mm f/2.8 & 2012 & 12-35 & f/2.8 & 24-70 & 0.25 & 305 & Y & Y & 一代 \\
+Pana & 12-35mm f/2.8 II & 2017 & 12-35 & f/2.8 & 24-70 & 0.25 & 305 & Y & Y &  \\
+Pana & Vario-Elmarit 12-35mm f/2.8 ASPH Power O.I.S. & 2022 & 12-35 & f/2.8 & 24-70 & 0.15 & 316 & Y & Y & 三代 DG \\
+Pana & Vario-Elmarit 12-60mm f/2.8-4 & 2017 & 12-60 & f/2.8-4 & 24-120 & 0.20 & 320 & Y & Y &  \\
+\rowcolor{ownedrow}
+Pana & \textbf{12-60mm f/3.5-5.6} & 2016 & 12-60 & f/3.5-5.6 & 24-120 & 0.20 & 210 & Y & Y & \textbf{套装级；已有} \\
+OM/Oly & 12-40mm f/2.8 PRO & 2013 & 12-40 & f/2.8 & 24-80 & 0.20 & 382 & — & Y & 一代 \\
+OM/Oly & 12-40mm f/2.8 PRO II & 2022 & 12-40 & f/2.8 & 24-80 & 0.20 & 382 & — & Y &  \\
+OM/Oly & 12-45mm f/4 PRO & 2020 & 12-45 & f/4 & 24-90 & 0.12 & 254 & — & Y &  \\
+OM/Oly & 12-50mm f/3.5-6.3 EZ & 2011 & 12-50 & f/3.5-6.3 & 24-100 & 0.20 & 211 & — & Y & 电动/微距模式 \\
+OM/Oly & 12-100mm f/4 IS PRO & 2016 & 12-100 & f/4 & 24-200 & 0.15 & 561 & Y & Y &  \\
+Pana & 14-42mm f/3.5-5.6 & 2010 & 14-42 & f/3.5-5.6 & 28-84 & 0.30 & 165 & Y & — & 早期套头 \\
+Pana & 14-42mm f/3.5-5.6 II & 2013 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 110 & Y & — &  \\
+Pana & PZ 14-42mm f/3.5-5.6 & 2011 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 95 & Y & — & 电动变焦 \\
+Pana & 14-45mm f/3.5-5.6 & 2008 & 14-45 & f/3.5-5.6 & 28-90 & 0.30 & 195 & Y & — & 初代套头 \\
+OM/Oly & 14-42mm f/3.5-5.6 & 2009 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 150 & — & — & 初代套头 \\
+OM/Oly & 14-42mm f/3.5-5.6 II & 2010 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 112 & — & — &  \\
+OM/Oly & 14-42mm f/3.5-5.6 II R & 2011 & 14-42 & f/3.5-5.6 & 28-84 & 0.25 & 112 & — & — &  \\
+OM/Oly & 14-42mm f/3.5-5.6 EZ & 2014 & 14-42 & f/3.5-5.6 & 28-84 & 0.20 & 91 & — & — & 电动饼干 \\
+\end{longtable}
+\end{center}
+\subsection{标准大光圈定焦（约 20–25mm）}
+\label{role-3}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{标准大光圈定焦（约 20–25mm）参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Pana & 20mm f/1.7 & 2009 & 20 & f/1.7 & 40 & 0.20 & 100 & — & — & 一代 \\
+Pana & 20mm f/1.7 II & 2013 & 20 & f/1.7 & 40 & 0.20 & 87 & — & — & 饼干 \\
+OM/Oly & 20mm f/1.4 PRO & 2021 & 20 & f/1.4 & 40 & 0.25 & 247 & — & Y &  \\
+\rowcolor{ownedrow}
+Pana & \textbf{Summilux 25mm f/1.4} & 2011 & 25 & f/1.4 & 50 & 0.30 & 200 & — & — & \textbf{一代；已有} \\
+\rowcolor{ownedrow}
+Pana & \textbf{Summilux 25mm f/1.4 II} & 2019 & 25 & f/1.4 & 50 & 0.30 & 205 & — & Y & \textbf{已有} \\
+Pana & 25mm f/1.7 & 2015 & 25 & f/1.7 & 50 & 0.25 & 125 & — & — &  \\
+OM/Oly & 25mm f/1.8 & 2014 & 25 & f/1.8 & 50 & 0.24 & 136 & — & — &  \\
+OM/Oly & 25mm f/1.2 PRO & 2016 & 25 & f/1.2 & 50 & 0.30 & 410 & — & Y &  \\
+\end{longtable}
+\end{center}
+\subsection{人像定焦（约 42.5–45–75mm）}
+\label{role-4}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{人像定焦（约 42.5–45–75mm）参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Pana & Nocticron 42.5mm f/1.2 & 2014 & 42.5 & f/1.2 & 85 & 0.50 & 425 & Y & — & 人像旗舰 \\
+Pana & 42.5mm f/1.7 & 2015 & 42.5 & f/1.7 & 85 & 0.31 & 130 & Y & — &  \\
+Pana & Macro-Elmarit 45mm f/2.8 & 2009 & 45 & f/2.8 & 90 & 0.15 & 225 & Y & — & 1:1 微距 \\
+OM/Oly & 45mm f/1.8 & 2011 & 45 & f/1.8 & 90 & 0.50 & 116 & — & — &  \\
+OM/Oly & 45mm f/1.2 PRO & 2017 & 45 & f/1.2 & 90 & 0.50 & 410 & — & Y &  \\
+OM/Oly & 75mm f/1.8 & 2012 & 75 & f/1.8 & 150 & 0.84 & 305 & — & — &  \\
+\end{longtable}
+\end{center}
+\subsection{中长焦 / 远摄变焦（远端 $\textbackslash{}geq$150mm）}
+\label{role-5}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{longtable}{@{}llp{2.8cm}cccccccp{2.0cm}@{}}
+\caption{中长焦 / 远摄变焦（远端 $\textbackslash{}geq$150mm）参数对照}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endfirsthead
+\multicolumn{11}{c}{\tablename\ \thetable{}（续）}\\
+\toprule
+品牌 & 镜头 & 年份 & 焦距 & 光圈 & 等效焦距 & 最近对焦 & 重量 & OIS & 防滴 & 备注 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+OM/Oly & 12-200mm f/3.5-6.3 & 2019 & 12-200 & f/3.5-6.3 & 24-400 & 0.22 & 455 & — & Y & 高倍变焦 \\
+OM/Oly & 14-150mm f/4-5.6 & 2010 & 14-150 & f/4-5.6 & 28-300 & 0.50 & 280 & — & — & 一代 \\
+OM/Oly & 14-150mm f/4-5.6 II & 2015 & 14-150 & f/4-5.6 & 28-300 & 0.50 & 284 & — & Y &  \\
+OM/Oly & 40-150mm f/4-5.6 & 2010 & 40-150 & f/4-5.6 & 80-300 & 0.90 & 190 & — & — & 一代 \\
+OM/Oly & 40-150mm f/4-5.6 R & 2011 & 40-150 & f/4-5.6 & 80-300 & 0.90 & 190 & — & — &  \\
+OM/Oly & 40-150mm f/2.8 PRO & 2014 & 40-150 & f/2.8 & 80-300 & 0.70 & 760 & — & Y & 不含脚架环约重 \\
+OM/Oly & 40-150mm f/4 PRO & 2022 & 40-150 & f/4 & 80-300 & 0.70 & 382 & — & Y &  \\
+Pana & 45-150mm f/4-5.6 & 2012 & 45-150 & f/4-5.6 & 90-300 & 0.90 & 200 & Y & — &  \\
+Pana & PZ 45-175mm f/4-5.6 & 2011 & 45-175 & f/4-5.6 & 90-350 & 0.90 & 210 & Y & — & 电动变焦 \\
+\rowcolor{ownedrow}
+Pana & \textbf{45-200mm f/4-5.6} & 2008 & 45-200 & f/4-5.6 & 90-400 & 1.00 & 380 & Y & — & \textbf{一代；已有} \\
+\rowcolor{ownedrow}
+Pana & \textbf{45-200mm f/4-5.6 II} & 2017 & 45-200 & f/4-5.6 & 90-400 & 1.00 & 370 & Y & Y & \textbf{已有} \\
+Pana & Vario-Elmarit 50-200mm f/2.8-4 & 2018 & 50-200 & f/2.8-4 & 100-400 & 0.75 & 655 & Y & Y &  \\
+OM/Oly & 50-200mm f/2.8 IS PRO & 2024 & 50-200 & f/2.8 & 100-400 & 0.78 & 1075 & Y & Y & 不含脚架环 \\
+OM/Oly & 75-300mm f/4.8-6.7 & 2010 & 75-300 & f/4.8-6.7 & 150-600 & 0.90 & 430 & — & — & 一代 \\
+OM/Oly & 75-300mm f/4.8-6.7 II & 2013 & 75-300 & f/4.8-6.7 & 150-600 & 0.90 & 423 & — & — &  \\
+Pana & 100-300mm f/4-5.6 & 2010 & 100-300 & f/4-5.6 & 200-600 & 1.50 & 520 & Y & — & 一代 \\
+Pana & 100-300mm f/4-5.6 II & 2017 & 100-300 & f/4-5.6 & 200-600 & 1.50 & 520 & Y & Y &  \\
+Pana & Vario-Elmar 100-400mm f/4-6.3 & 2016 & 100-400 & f/4-6.3 & 200-800 & 1.30 & 985 & Y & Y & 一代 \\
+Pana & Vario-Elmar 100-400mm f/4-6.3 II & 2023 & 100-400 & f/4-6.3 & 200-800 & 1.30 & 985 & Y & Y & 二代 \\
+OM/Oly & 100-400mm f/5-6.3 IS & 2020 & 100-400 & f/5-6.3 & 200-800 & 1.30 & 1120 & Y & Y &  \\
+OM/Oly & 150-400mm f/4.5 TC1.25x IS PRO & 2020 & 150-400 & f/4.5 & 300-800 & 1.30 & 1875 & Y & Y & 内置 1.25x \\
+\end{longtable}
+\end{center}
+
+
+\section{选购速记（对照常见需求）}
+\begin{center}
+\begin{tabular}{llp{7.2cm}}
+\toprule
+需求 & 优先关注 & 备注 \\
+\midrule
+暗光超广 & Pana 9\,mm $f/1.7$；老蛙非本文 & 比 8--18 / 9--18 更快 \\
+高端超广变焦 & DG 8--18；Oly 7--14 PRO / 8--25 PRO & 7--14 无滤镜螺纹 \\
+一镜旅行 & DG 12--60；Oly 12--100 / 12--45 & 焦段 vs 画质 / 重量权衡 \\
+恒定 $f/2.8$ 标准变焦 & 12--35（Pana）；12--40 PRO（Oly） & 经典 24--70/80 思路 \\
+人像性价比 & Oly 45\,mm $f/1.8$；Pana 42.5\,mm $f/1.7$ & 轻便 \\
+人像旗舰 & Nocticron 42.5；Oly 45\,mm $f/1.2$ PRO & 体积与价格跃升 \\
+微距 & Oly 60\,mm；Pana 30\,mm / 45\,mm；OM 90\,mm & 90\,mm 可达 2:1 \\
+鸟类 / 远摄 & 100--400；150--400 PRO；50--200 $f/2.8$ & 预算跨度极大 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{与个人装备文档的关系}
+个人现有装备评估与出行组合见上级目录 \texttt{my-gear/camera\_kit\_guide.pdf}。
+本对比文档用于在松下 / 奥巴官方镜头池中做参数级筛选，不替代实拍画质评价。
+
+\end{document}
