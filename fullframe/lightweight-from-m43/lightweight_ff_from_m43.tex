@@ -1,0 +1,611 @@
+\documentclass[12pt,a4paper]{ctexart}
+
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{makecell}
+
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=15pt}
+\hypersetup{colorlinks=true,linkcolor=black!70!blue,urlcolor=blue!60!black}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{轻量全画幅：基于现有 M4/3 的决策}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{轻量级全画幅推荐：\\基于现有 M4/3 装备\\——要不要升级？还有没有更好路径？}}
+\author{对照 G100D / E-M1 Mark~I 与现有镜头清单；价格为国内约 2026 中经验区间}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文从你已持有的 \textbf{Micro Four Thirds} 装备出发，回答三件事：
+（1）「轻量全画幅」现实上能轻到什么程度；
+（2）若仍要入全画幅，推荐哪些机身\,+\,镜头组合；
+（3）\textbf{更关键：} 对你而言是否该升级全画幅，还是先补 M4/3 缺口（9\,mm / G9 或 GH5 系）、或买一体机（如 PowerShot V1）更划算。
+结论预告：\textbf{全画幅不宜作为你的下一笔「默认升级」}；轻量全画幅只在明确要更深虚化\,/\,更高感余裕、并接受第二体系成本时才值得。
+机身侧除 A7C 系外，补充 \textbf{松下 S9}、ZV-E1、Sigma fp、R8 等轻量选项的对照；
+M4/3 主力升级则对照 \textbf{G9 系与 GH5 / GH5\,II}，而非只谈 G9。
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%============================================================
+\section{你的起点：现有 M4/3 已经覆盖什么}
+%============================================================
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.6cm}@{}}
+\toprule
+类别 & 现有 & 含义 \\
+\midrule
+轻便机 & G100D & 街拍\,/\,旅行\,/\,Vlog 已有；无 IBIS \\
+主力机 & E-M1 Mark~I & 有 IBIS，但代际偏旧（对焦\,/\,高感\,/\,缓冲） \\
+日常变焦 & 12--32 / 12--60 & 等效 $24$--$64$ / $24$--$120$；焦段覆盖完整 \\
+大光圈定焦 & 25\,$f/1.4$、42.5\,$f/1.7$ 等 & 标准\,/\,人像虚化与暗光已有入口 \\
+超广 & 星耀 10\,mm 手动 $f/5.6$ & \textbf{AF 超广与暗光超广仍空} \\
+长焦 & 45--200 & 等效约到 $400$\,mm；画质\,/\,AF 一般 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.4em}
+\noindent\textbf{基准重量（约）：}
+\begin{itemize}[leftmargin=2em]
+  \item G100D + 12--32：约 $350+70\approx 420$\,g（极致轻装）
+  \item G100D + 25\,$f/1.4$：约 $550$\,g 级
+  \item E-M1 + 12--60：约 $700$\,g 上下
+\end{itemize}
+
+\vspace{0.3em}
+\noindent\textbf{虚化现实（别被「全画幅」话术带偏）：}
+\begin{itemize}[leftmargin=2em]
+  \item 25\,mm $f/1.4$（等效 $50$）$\rightarrow$ 景深观感约全画幅 $f/2.8$
+  \item 42.5\,mm $f/1.7$（等效 $85$）$\rightarrow$ 景深观感约全画幅 $f/3.4$
+  \item 你已经能做出「有主体分离」的人像；全画幅的跃迁主要在
+    \textbf{$85$\,mm $f/1.8$ 一类真正浅景深}，以及\textbf{高感与后期余裕}，
+    不是「从不能虚化变成能虚化」。
+\end{itemize}
+
+%============================================================
+\section{先破除幻觉：轻量全画幅有多「轻」？}
+%============================================================
+
+全画幅机身可以做得很小，但\textbf{镜头光学}仍按大底设计——
+「机身像卡片、镜头像砖」很常见。谈轻量必须\textbf{机+头一起算}。
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+配置 & 约重 & 相对你的轻装 & 说明 \\
+\midrule
+G100D + 12--32（现有） & $\sim\!420$\,g & 基准 & 全画幅很难整体更轻 \\
+A7C + FE 40\,$f/2.5$ G & $\sim\!510+173\approx 680$\,g & 明显更重 & 仍算「轻量全画幅」优等生 \\
+\textbf{S9} + 18--40 / 适马 45\,$f/2.8$ & $\sim\!486+155$--$215\approx 640$--$700$\,g & 同级偏轻 & 全画幅里最轻机身之一；无 EVF \\
+A7C + FE 28--60 套头 & $\sim\!510+167\approx 680$\,g & 同级 & 焦段齐，光圈慢 \\
+A7C + 腾龙 28--75 $f/2.8$ & $\sim\!510+550\approx 1060$\,g & 远重于 E-M1 套机 & 发挥大底，但不轻 \\
+R8 + RF 50\,$f/1.8$ & $\sim\!460+160\approx 620$\,g & 较轻 & \textbf{无 IBIS} \\
+Sigma fp + 45\,$f/2.8$ & $\sim\!422+215\approx 640$\,g & 较轻 & 极简；无 IBIS、无 EVF \\
+Z5 + Z 40\,$f/2$ & $\sim\!675+170\approx 845$\,g & 偏重 & 入门友好，非轻装向 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.4em}
+\noindent\textbf{结论：}
+若你的痛点是「再轻一点、更好带」，\textbf{全画幅不是答案}——
+G100D 轻装仍更轻。全画幅只有在你愿意用约 $650$--$1100$\,g 换\textbf{虚化\,/\,高感\,/\,后期}时才成立。
+
+%============================================================
+\section{要不要升级全画幅？决策树}
+%============================================================
+
+\subsection{值得认真考虑全画幅，若你同时满足多条}
+
+\begin{itemize}[leftmargin=2em]
+  \item 经常拍人像\,/\,环境人像，嫌 42.5\,$f/1.7$ 的虚化不够，想要接近 $85$\,mm $f/1.8$ 的分离感；
+  \item 夜景\,/\,室内活动里，E-M1 高感与对焦已成为成品率瓶颈，且升级 G9 / GH5 系仍不够；
+  \item 愿意投入约 \textbf{¥1.0 万起}（机+一支真能用的头），并接受\textbf{第二套电池\,/\,卡口\,/\,包内决策}；
+  \item 动机不是「听说全画幅更专业」，而是具体画面差一截。
+\end{itemize}
+
+\subsection{现在不应升级全画幅，若主要是下面这些想法}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lp{7.8cm}@{}}
+\toprule
+想法 & 更好的回应 \\
+\midrule
+想要更轻便出门
+  & 继续 G100D；或一体机（V1）；\textbf{不要}买全画幅 \\
+缺超广\,/\,夜巷超广
+  & 先买 \textbf{9\,mm $f/1.7$}（或白天 8--18）；全画幅超广头更重更贵 \\
+E-M1 老了、对焦不行
+  & 优先换 M4/3 主力：\textbf{静照偏 G9 系}，\textbf{视频偏 GH5 / GH5\,II}——镜头资产可继续用 \\
+想「画质上台阶」但预算 $<$ ¥0.8 万
+  & 补镜头或换二手 G9\,I / GH5；半吊子全画幅套头体验往往不如补齐的 M4/3 \\
+视频是主业、嫌 G100D 规格不够
+  & 先考虑 \textbf{GH5\,II（或二手 GH5）}，不必为此跳全画幅 \\
+看到别人全画幅虚化很好看
+  & 先问：你现有 25 / 42.5 是否已经拍满？多数时候没拍满 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{对你的一句话判断}
+
+\noindent
+以当前清单与已写的套机指南一致：
+\textbf{下一笔钱的默认顺序不是全画幅}，而是
+「补洞镜头 $\rightarrow$ 现代化 M4/3 主力机 $\rightarrow$（可选）轻便一体机」；
+全画幅是\textbf{有明确大底题材后的第二系统}，不是替换 G100D 的轻装方案。
+
+%============================================================
+\section{更好的路径（相对「现在就上全画幅」）}
+%============================================================
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}clp{6.8cm}@{}}
+\toprule
+优先级 & 动作 & 为什么更适合你 \\
+\midrule
+\textbf{P0} & Leica DG 9\,mm $f/1.7$（约 ¥0.22--0.28 万）
+  & 补系统真正空位：AF 暗光超广；吃现有机身 \\
+\textbf{P1} & E-M1 $\rightarrow$ \textbf{G9 系或 GH5 系}（二选一作主力）
+  & 对焦\,/\,高感\,/\,双防抖；镜头不用重买；见下节对照 \\
+P1b & （可选）PowerShot V1（约 ¥0.35 万）
+  & 独立轻便一体机；$16$--$50$；不重复 $24$--$70$ 卡片机逻辑 \\
+P2 & DG 8--18 / 更好长焦等
+  & 按题材；仍在同一卡口内放大能力 \\
+\textbf{P3} & 轻量全画幅第二系统
+  & 仅当 P0--P1 完成后，仍明确要更深虚化\,/\,更大底余裕 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{P1 专项：G9 系 vs GH5 / GH5\,II}
+
+你已有 \textbf{G100D}（轻便\,/\,Vlog）与老化的 \textbf{E-M1}（IBIS 主力）。
+换「大机身」时，不必默认只有 G9——\textbf{GH5 系}同样吃尽现有松下 OIS 镜头，且视频能力往往更强。
+原则：\textbf{G100D 继续留作轻装}；E-M1 换成 G9 \textbf{或} GH5 之一，不要长期三台「都像主力」。
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+机身 & 约重 & 定位 & 二手\,/\,准新约价 & 一句话 \\
+\midrule
+G9 Mark~I
+  & $\sim\!658$\,g
+  & 静照\,/\,连拍性价比
+  & ¥0.35--0.55 万
+  & 便宜现代化；对焦弱于 G9\,II \\
+\textbf{G9\,II}
+  & $\sim\!658$\,g
+  & 当代静照\,/\,混合主力
+  & ¥0.95--1.40 万
+  & 相位对焦、高感与缓冲明显进步 \\
+GH5（一代）
+  & $\sim\!725$\,g
+  & 视频经典、二手极便宜
+  & ¥0.30--0.50 万
+  & 4K/10bit 传奇；静照对焦偏旧 \\
+\textbf{GH5\,II}
+  & $\sim\!727$\,g
+  & 视频主力、直播\,/\,10bit
+  & ¥0.55--0.85 万
+  & 相对一代改善 AF 与编码；仍偏视频 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.3em}
+\noindent\textbf{怎么选（结合你的双机结构）：}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lp{8.4cm}@{}}
+\toprule
+你的主诉求 & 更合适 \\
+\midrule
+旅行\,/\,人文\,/\,活动静照，对焦与高感是痛点
+  & \textbf{G9\,II}（预算紧则二手 \textbf{G9\,I}） \\
+短片、访谈、活动录像、要 10bit / 较好机内规格
+  & \textbf{GH5\,II}；预算紧可二手 \textbf{GH5} \\
+静照与视频各半、只想买一台大机
+  & 偏静照仍选 \textbf{G9\,II}；视频占比明显更高再选 GH5\,II \\
+已经觉得 G100D 视频「够用」，只是 E-M1 老了
+  & \textbf{优先 G9 系}——别为用不上的视频规格多花钱、多重机身 \\
+想靠「换 GH5」解决超广或虚化
+  & 不行；那是 9\,mm / 定焦的活，与机身型号无关 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.3em}
+\noindent\textbf{相对全画幅的含义：}
+\begin{itemize}[leftmargin=2em]
+  \item 上 G9 / GH5 \textbf{不}引入新卡口，9\,mm、12--60、25、42.5 全部立刻变强（双防抖、更好机身）。
+  \item GH5\,II（约 ¥0.55--0.85 万）常比入门轻量全画幅整机更便宜，却能直接解决「E-M1 老了 + 要正经视频」；
+    若你的视频野心到了「全画幅 Log / 浅景深视频」，再谈 S9 / ZV-E1，而不是跳过 GH5 直接上大底。
+  \item \textbf{不要} G9 + GH5 双持长期主力：与 G100D 叠成三台决策地狱；选一条线替换 E-M1。
+\end{itemize}
+
+\vspace{0.4em}
+\noindent\textbf{预算对照（粗算）：}
+\begin{itemize}[leftmargin=2em]
+  \item 9\,mm + 二手 G9\,I：约 ¥0.7--1.1 万 $\rightarrow$ 静照向 M4/3 现代化。
+  \item 9\,mm + 二手 GH5 / GH5\,II：约 ¥0.55--1.15 万 $\rightarrow$ 视频向现代化，静照也能用。
+  \item 9\,mm + G9\,II：约 ¥1.2--1.7 万 $\rightarrow$ 当代混合主力一步到位。
+  \item 入门轻量全画幅（A7C + 40\,$f/2.5$）：约 ¥0.9--1.2 万 $\rightarrow$ 第二体系，但超广缺口、E-M1 老化\textbf{都还在}。
+  \item 同预算下，对你通常是「补齐本家（含在 G9 / GH5 里选一台）」$>$「另起全画幅炉灶」。
+\end{itemize}
+
+\vspace{0.3em}
+\noindent\textit{相关文档：}
+\texttt{m43/my-gear/camera\_kit\_guide.tex}（原 G9 专项可与本文 GH5 对照一并读）；
+\texttt{street-photography/v1\_purchase\_decision.tex}；
+\texttt{fullframe/used-value-kit/used\_ff\_buying\_guide.tex}（性价比全画幅总览）。
+
+%============================================================
+\section{若仍要上：轻量全画幅机身推荐}
+%============================================================
+
+原则：\textbf{优先有 IBIS}（你已习惯 E-M1 防抖；G100D 无防抖是痛点之一）、
+优先二手\,/\,准新、机身尽量压在约 $550$\,g 内、生态要能买到轻头。
+重量均为\textbf{含电池约值}（厂商标称口径可能略有出入）。
+
+\subsection{机身短名单（按轻装相关度）}
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lcccp{3.6cm}@{}}
+\toprule
+机身 & 约重 & IBIS / EVF & 约价（二手\,/\,准新） & 对你的点评 \\
+\midrule
+\textbf{松下 S9}
+  & $\sim\!486$\,g & 有 / \textbf{无}
+  & ¥0.85--1.15 万
+  & 全画幅最轻档之一；菜单亲近；偏创作者 \\
+\textbf{索尼 A7C}
+  & $\sim\!509$\,g & 有 / 有
+  & ¥0.70--0.90 万
+  & \textbf{轻量摄影默认首选}；生态最好 \\
+\textbf{索尼 A7C\,II}
+  & $\sim\!514$\,g & 有 / 有
+  & ¥1.10--1.40 万
+  & 当代对焦\,/\,操作；预算够再上 \\
+索尼 A7CR
+  & $\sim\!515$\,g & 有 / 有
+  & ¥1.40--1.80 万
+  & A7C 身材 + 高像素；吃镜头与存储 \\
+索尼 ZV-E1
+  & $\sim\!483$\,g & 有 / \textbf{无}
+  & ¥0.95--1.25 万
+  & 视频特化全幅；静照操控弱于 A7C \\
+Sigma fp
+  & $\sim\!422$\,g & \textbf{无} / \textbf{无}
+  & ¥0.45--0.70 万
+  & 机身极轻；电子快门、配件党 \\
+Sigma fp\,L
+  & $\sim\!427$\,g & \textbf{无} / 外挂
+  & ¥0.70--1.00 万
+  & 6100 万；更吃脚架\,/\,外接 EVF \\
+佳能 R8
+  & $\sim\!461$\,g & \textbf{无} / 有
+  & ¥0.90--1.30 万
+  & 轻、对焦现代；慢门广角吃亏 \\
+佳能 RP
+  & $\sim\!485$\,g & 无 / 有
+  & ¥0.40--0.60 万
+  & 只适合「试大底」；不建议深耕 \\
+索尼 A7\,III
+  & $\sim\!650$\,g & 有 / 有
+  & ¥0.62--0.85 万
+  & 性价比神机，轻装叙事一般 \\
+尼康 Z5
+  & $\sim\!675$\,g & 有 / 有
+  & ¥0.50--0.75 万
+  & 便宜靠谱；偏入门全幅非轻装 \\
+尼康 Zf
+  & $\sim\!710$\,g & 有 / 有
+  & ¥1.10--1.50 万
+  & 复古好看；机身已不轻 \\
+松下 S5 / S5\,II
+  & $\sim\!700$\,g+ & 有 / 有
+  & 视代际
+  & 菜单亲近；机+头难称轻量 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{怎么读这张表}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{一线轻装（有 IBIS + 真能挂机）：}
+    \textbf{A7C / A7C\,II}（要 EVF、镜头超市）与 \textbf{S9}（要最轻机身、松下流程、可接受无 EVF）。
+  \item \textbf{同级特殊定位：}
+    A7CR（高像素轻机）；ZV-E1（视频）；R8（轻但无 IBIS）；Sigma fp 系（极简\,/\,影像派）。
+  \item \textbf{入门全幅但不轻：}
+    A7\,III、Z5、S5 系——适合「性价比第二系统」，不适合「比 G100D 更轻」的幻想。
+  \item \textbf{Zf：} 手感与色彩口碑好，但约 $710$\,g，本文不把它算进轻量短名单核心。
+\end{itemize}
+
+\subsection{松下 S9：对你特别值得单独说}
+
+S9 是目前\textbf{最轻的「正经可换镜全画幅」之一}（含电池约 $486$\,g），有 5 轴 IBIS、相位检测对焦、翻转屏，定位偏创作者\,/\,直出\,/\,手机联动（Lumix Lab）。
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lp{8.4cm}@{}}
+\toprule
+对你有利 & 代价 \\
+\midrule
+机身比 A7C 更轻一截；有 IBIS（优于 R8）
+  & \textbf{无 EVF}——强光街拍与 V1 / G100D 比是短板 \\
+菜单\,/\,色彩与现有松下 G 系更连续
+  & L 卡口轻头选择\textbf{少于}索尼 FE；二手流通也弱一截 \\
+可挂 18--40、适马 45\,$f/2.8$ 等真正轻头
+  & 想 $f/2.8$ 变焦或 85 人像，总重很快失去「轻」 \\
+视频与直出工作流现代
+  & 按键与摄影向操控不如 A7C / S5\,II；偏「屏幕相机」 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.3em}
+\noindent\textbf{和你现有器材的关系：}
+\begin{itemize}[leftmargin=2em]
+  \item S9 \textbf{不能}接 M4/3 镜头；仍是第二卡口，G100D / E-M1 镜头资产带不过去。
+  \item 若动机是「松下菜单 + 轻全幅」——S9 比 S5\,II 更贴轻装；若动机是「摄影主力 + EVF」——仍更看 A7C 或先 G9。
+  \item 若动机是「无 EVF 的轻便创作机」——先对比 \textbf{PowerShot V1}（一体、$16$--$50$、更省）再决定是否值得上 L 口。
+\end{itemize}
+
+\subsection{其他轻量机身速评}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{A7CR：} 要轻装又要裁切\,/\,风光余量时考虑；文件大、更吃三脚架与好镜头，不是「随便挂机」。
+  \item \textbf{ZV-E1：} 全画幅 Vlog 机；对你已有 G100D 时，增量主要在视频底与镜头可换，静照优先级低于 A7C / S9。
+  \item \textbf{Sigma fp / fp\,L：} 机身纪录级轻，但无 IBIS、依赖电子快门与配件（EVF\,/\,手柄）；适合明确接受「模块化影像机器」的人，不适合想开箱即用的旅行挂机。
+  \item \textbf{R8 / RP：} 机身轻，无 IBIS；RP 仅试水。人像定焦为主尚可，广角慢门与手持夜景不如 S9 / A7C。
+  \item \textbf{S5 / S5\,II：} 对你「松下连续」很香，但机身已约 $700$\,g+，应归入\textbf{正规全画幅主力}，不是轻量专题主角。
+\end{itemize}
+
+\vspace{0.3em}
+\noindent\textbf{系统选择（更新）：}
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{默认摄影轻装：} 索尼 \textbf{A7C / A7C\,II}——轻头最多、二手最好出、有 EVF。
+  \item \textbf{松下品牌连续 + 极致机身重量：} \textbf{S9}——接受无 EVF、并确认能买到合适的 L 口轻头。
+  \item \textbf{视频优先全幅：} ZV-E1 或 S9；静照仍不如 A7C。
+  \item 不要因为「也是松下」就跳过 M4/3 的 9\,mm / G9：那是补现有资产，S9 是另起炉灶。
+\end{itemize}
+
+\subsection{不建议当作「轻量方案」的}
+
+\begin{itemize}[leftmargin=2em]
+  \item 任何「机身很轻 + $f/2.8$ 大三元」——总重立刻破公斤，失去轻装意义（S9 / A7C 皆然）。
+  \item 无 IBIS 机身 + 慢光圈超广——你从 M4/3 迁出却丢掉防抖，夜景可能更难受。
+  \item 为了轻去买 RP 然后堆 RF 原厂头——机身省下的钱会在镜头上吐回去。
+  \item 买 S9 却配 S-Pro 大三元——等于买了轻机身、背了重套机；与轻装目标矛盾。
+\end{itemize}
+
+%============================================================
+\section{轻量镜头与整机套餐}
+%============================================================
+
+\subsection{优先考虑的轻头（索尼 E）}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lccp{4.4cm}@{}}
+\toprule
+镜头 & 约重 & 二手约价 & 角色 \\
+\midrule
+FE 40\,mm $f/2.5$ G & $\sim\!173$\,g & ¥0.22--0.30 万 & \textbf{挂机人文}；体积优秀 \\
+FE 28--60\,mm $f/4$--$5.6$ & $\sim\!167$\,g & ¥0.08--0.15 万 & 最轻变焦覆盖；光圈慢 \\
+FE 50\,mm $f/1.8$ & $\sim\!186$\,g & ¥0.08--0.14 万 & 最便宜发挥大底虚化 \\
+FE 85\,mm $f/1.8$ & $\sim\!371$\,g & ¥0.25--0.35 万 & \textbf{相对你 42.5 的真正跃迁} \\
+适马 45\,mm $f/2.8$ DG DN & $\sim\!215$\,g & ¥0.18--0.26 万 & 小品挂机，偏慢 \\
+腾龙 20/24/35\,mm $f/2.8$ Di III & $\sim\!200$--$220$\,g & ¥0.12--0.20 万 & 轻量定焦拼焦段 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.3em}
+\noindent\textit{刻意后置：}
+腾龙 28--75 $f/2.8$、适马 28--70 $f/2.8$ 等——画质与暗光优秀，但总重回到「正经全画幅套机」，
+适合「第二系统主力」而非「轻量挂机」。详见 \texttt{used\_ff\_buying\_guide.tex}。
+
+\subsection{优先考虑的轻头（L 卡口，给 S9 / fp）}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lccp{4.4cm}@{}}
+\toprule
+镜头 & 约重 & 约价 & 角色 \\
+\midrule
+Lumix S 18--40\,mm $f/4.5$--$6.3$
+  & $\sim\!155$\,g & ¥0.25--0.35 万
+  & \textbf{S9 最佳轻变焦伴侣}；光圈慢 \\
+适马 45\,mm $f/2.8$ DG DN C
+  & $\sim\!215$\,g & ¥0.18--0.26 万
+  & L/E 双平台小品挂机 \\
+适马 17/24/35\,mm $f/2.8$--$3.5$ 等小品
+  & $\sim\!200$--$300$\,g & 视型号
+  & 拼焦段；比大三元轻一个量级 \\
+Lumix S 50\,mm $f/1.8$
+  & $\sim\!300$\,g & ¥0.25--0.35 万
+  & 标准大光圈；发挥全幅虚化 \\
+Lumix S 26\,mm $f/8$
+  & $\sim\!90$\,g & 较低
+  & 极轻但手动、$f/8$；玩票多于主力 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.3em}
+\noindent\textit{提醒：}
+L 口「轻头池」明显窄于索尼 FE；S9 要保持轻装，应\textbf{先锁定 18--40 或适马小品}，
+不要默认走向 S 24--70 / 70--200 一类体重头。
+
+\subsection{推荐套餐（仅当你已决定上全画幅）}
+
+\subsubsection*{套餐 L1：轻量挂机（首选试水）}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+项目 & 配置 \\
+\midrule
+机身 & 索尼 A7C（二手） \\
+镜头 & FE 40\,mm $f/2.5$ G \\
+可选 & FE 50\,mm $f/1.8$（更虚化）或 28--60（要变焦时） \\
+约重 & $680$\,g 级（单头） \\
+约预算 & ¥0.95--1.20 万 \\
+适合 & 人文、旅行挂机、想体验全画幅色彩与高感 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{相对你现有：}
+重量接近「G100D+定焦」偏重一侧；虚化与高感优于 25\,$f/1.4$ 同级观感，但\textbf{不会}让包突然变轻。
+G100D 轻装仍应保留。
+
+\subsubsection*{套餐 L2：轻量 + 人像跃迁}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+项目 & 配置 \\
+\midrule
+机身 & A7C 或 A7C\,II \\
+镜头 & FE 85\,mm $f/1.8$（核心）+ 40\,$f/2.5$ 或 28--60 \\
+约预算 & ¥1.20--1.70 万（视机身代际） \\
+适合 & 明确要碾压 42.5\,$f/1.7$ 的人像分离 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{这是全画幅对你最「说得通」的理由：}
+85\,$f/1.8$ 的景深与主体分离，是 M4/3 上同级便携头很难等价替代的。
+
+\subsubsection*{套餐 L3：当代轻量均衡（预算更松）}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+项目 & 配置 \\
+\midrule
+机身 & A7C\,II \\
+镜头 & 28--60 或 40\,$f/2.5$；进阶再加腾龙 28--75（接受变重） \\
+约预算 & ¥1.40--1.90 万起 \\
+适合 & 想要更现代的对焦\,/\,操作，并长期把全画幅当第二主力 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsubsection*{套餐 L4：佳能轻机（有条件）}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+项目 & 配置 \\
+\midrule
+机身 & EOS R8 \\
+镜头 & RF 50\,$f/1.8$；或 EF 转接 50/85 \\
+约预算 & ¥1.00--1.50 万 \\
+注意 & \textbf{无 IBIS}；广角慢门、手持夜景弱于 A7C \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent 仅当你极看重对人眼对焦与机身手感、且多为光圈够大的定焦人像时考虑；
+否则对你这种从 E-M1 防抖体系出来的人，\textbf{A7C 更稳妥}。
+
+\subsubsection*{套餐 L5：松下 S9 轻装（品牌连续）}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+项目 & 配置 \\
+\midrule
+机身 & 松下 Lumix S9 \\
+镜头 & S 18--40\,mm（变焦）或 适马 45\,mm $f/2.8$（挂机） \\
+可选 & S 50\,mm $f/1.8$（要虚化时） \\
+约重 & $640$--$700$\,g 级（单轻头） \\
+约预算 & ¥1.10--1.50 万（机+一头） \\
+适合 & 要松下菜单、极轻机身、视频\,/\,直出；可接受无 EVF \\
+注意 & M4/3 镜头不能用；强光取景弱于 A7C；先对比 V1 是否已够 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{相对 L1（A7C）：}
+机身往往更轻、品牌学习成本更低；镜头选择与二手残值通常不如索尼。
+对你：若「松下连续」权重很高，L5 可与 L1 并列考虑；若看重 EVF 与镜头超市，仍选 L1。
+
+%============================================================
+\section{和「继续 M4/3 / 买卡片机」怎么比}
+%============================================================
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+维度 & 9\,mm+G9/GH5 & PowerShot V1 & L1（A7C） & L5（S9） \\
+\midrule
+约预算 & ¥0.55--1.7 万 & ¥0.35 万 & ¥0.95--1.20 万 & ¥1.10--1.50 万 \\
+镜头资产延续 & \textbf{全部保留} & 无关 & 需新购 FE & 需新购 L \\
+超广缺口 & \textbf{直接补上} & $16$\,mm 有 & 另买头 & 另买头 \\
+人像虚化跃迁 & 有限 & 有限 & \textbf{85 时可观} & 需再配 50/85 \\
+视频规格跃迁 & \textbf{GH5 系最强} & 一体机够用 & 视镜头 & 创作者向 \\
+极致轻装 & G100D 仍最轻 & 一体机很轻 & 难赢饼干套 & 机身更轻、整机仍难赢 \\
+EVF & 有 & 无 & \textbf{有} & 无 \\
+体系复杂度 & 低 & 中 & 高 & 高（同是双卡口） \\
+默认优先级 & \textbf{最高} & 中 & 低 & 低（松下粉可上调） \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%============================================================
+\section{结论与行动建议}
+%============================================================
+
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{不要为了「轻」升级全画幅。}
+    你已有 G100D；轻量全画幅整机通常仍重一截。
+  \item \textbf{不要为了「缺超广 / E-M1 老化」升级全画幅。}
+    那是 9\,mm 与 \textbf{G9 系或 GH5 系}的活——钱花在本家，边际收益更高。
+  \item \textbf{M4/3 大机身：} 静照\,/\,混合优先 \textbf{G9\,II（或 G9\,I）}；
+    视频规格优先 \textbf{GH5\,II（或二手 GH5）}；与 G100D 分工，勿三台主力并存。
+  \item \textbf{若将来要全画幅：}
+    摄影向默认 \textbf{A7C / A7C\,II + 轻定焦}（人像再加 85\,$f/1.8$）；
+    若坚持松下流程且接受无 EVF，可选 \textbf{S9 + 18--40 / 适马 45}。
+  \item \textbf{更好的整体路径：}
+    \textbf{9\,mm $\rightarrow$ G9 或 GH5（二选一） $\rightarrow$（可选）V1 $\rightarrow$（很久以后）轻量全画幅}。
+\end{enumerate}
+
+\vspace{0.6em}
+\noindent\textbf{一句话：}
+对你而言，全画幅是「有题材、有预算、有心理准备养第二体系」时的选项；
+\textbf{现在更好的建议是把 M4/3 补完并现代化}，而不是急着买一台轻量全画幅。
+
+\vspace{1em}
+\noindent\textit{数据说明：}
+重量为厂商标称约值（通常含电池）；二手价为约 2026 中经验区间，成色与快门影响成交。
+决策权重基于 \texttt{m43/my-gear} 清单与既有套机指南，非实验室测评分。
+
+\end{document}

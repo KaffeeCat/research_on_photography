@@ -1,0 +1,664 @@
+\documentclass[12pt,a4paper]{ctexart}
+
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{polar}
+\usetikzlibrary{patterns}
+
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=15pt}
+\hypersetup{colorlinks=true,linkcolor=black!70!blue,urlcolor=blue!60!black}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{镜头卡口丰富度对比}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% 图表配色（避免紫系默认 AI 风）
+\definecolor{cSony}{HTML}{1F6F8B}
+\definecolor{cNikon}{HTML}{C45C26}
+\definecolor{cCanon}{HTML}{8B3A3A}
+\definecolor{cM43}{HTML}{2F6B4F}
+\definecolor{cL}{HTML}{B0892E}
+\definecolor{cFuji}{HTML}{5B7C3A}
+\definecolor{cMuted}{HTML}{6B7280}
+\definecolor{cBar2}{HTML}{4A5568}
+
+\title{\textbf{镜头卡口丰富度对比：\\索尼 E / 尼康 Z / 佳能 RF / 富士 X / M4/3 / L 卡口}}
+\author{以可购镜头数量、第三方开放度与「真正能用的丰富度」为轴}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文对比六个主流无反\,/\,微单卡口的\textbf{镜头生态丰富度}：
+\textbf{索尼 E}、\textbf{尼康 Z}、\textbf{佳能 RF}、\textbf{富士 X}、\textbf{微型四分之三（M4/3）}、\textbf{L 卡口}。
+「丰富度」先看数量，再拆成：本家\,/\,联盟原生镜头、含第三方的总目录、自动对焦第三方开放度，以及转接老镜的隐性库存。
+富士侧仅计 \textbf{X 卡口}（APS-C；XF/XC）；\textbf{GFX 的 G 卡口}属中画幅另一套生态，不并入主表。
+文中附多组柱状\,/\,分组\,/\,堆叠与雷达式对比图，便于一眼看清量级差距。
+数据来自公开数据库与综述（Camera Decision、Lensfinder、ISO3200、Gearorbit、L-Mount / Fuji X 专题等），时点约 \textbf{2026 年中}；不同口径统计口径不一，文中并列给出，避免单一数字误导。
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%============================================================
+\section{为什么要比「镜头数量」}
+%============================================================
+
+选机身往往买的是\textbf{未来十年的镜头池}。数量本身不等于「好用」，但能回答三件事：
+
+\begin{enumerate}[leftmargin=2em]
+  \item 常见焦段是否有多档价位可选（入门\,/\,中端\,/\,旗舰）；
+  \item 冷门需求（超长焦、移轴、极微距、大光圈超广）是否有人做；
+  \item 二手与租赁市场是否够深——数量多通常意味着流通更好。
+\end{enumerate}
+
+\noindent
+六个卡口不是同一代际：M4/3（2008）、索尼 E（2010）、富士 X（2011）积累最久；RF / Z（2018）与 L 联盟正式扩张（2018）更年轻，但增速与开放策略差异极大。
+
+%============================================================
+\section{统计口径说明（必读）}
+%============================================================
+
+\begin{center}
+\begin{tabular}{@{}lp{10.5cm}@{}}
+\toprule
+口径 & 含义 \\
+\midrule
+本家\,/\,联盟原生 & 卡口所属品牌（或 L 联盟成员）官方镜头；不含纯第三方 \\
+广义总目录 & 数据库收录的原生卡口镜头（含手动对焦、停产、小众品牌） \\
+AF 第三方开放度 & 能否方便买到 Sigma / Tamron / 国产 AF 头等「非本家」自动对焦镜头 \\
+转接库存 & 通过官方转接环可用的上一代卡口（EF、F、A 等），\textbf{不计入}下表主数量 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.5em}
+\noindent\textit{注意：}
+同一卡口在不同网站差几十支很常见——有的只计在售、有的含电影头\,/\,鱼眼\,/\,手动饼干。
+图表采用区间中位约数作可视化；决策请同时看表与图，不把某一个整数当真理。
+
+%============================================================
+\section{数量总表}
+%============================================================
+
+\subsection{本家 / 联盟原生（约数）}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lccp{5.2cm}@{}}
+\toprule
+卡口 & 约数 & 图表取值 & 备注 \\
+\midrule
+L 卡口 & $\sim\!90$--$120+$ & $105$ & 联盟即原生（含 Sigma） \\
+M4/3 & $\sim\!80+$ & $82$ & 松下 + OM / 奥林巴斯 \\
+索尼 E & $\sim\!70$--$75$ & $72$ & 仅索尼本家 \\
+富士 X & $\sim\!40$--$50$ & $45$ & 仅 XF/XC；不含 GF \\
+佳能 RF & $\sim\!38$--$55$ & $46$ & RF + RF-S \\
+尼康 Z & $\sim\!36$--$48$ & $42$ & Z + Z DX \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{广义总目录（含第三方）}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lcccp{4.2cm}@{}}
+\toprule
+卡口 & Camera Decision & Lensfinder & 其它 & 图表备注 \\
+\midrule
+索尼 E & $363$ & $321$ & --- & 断层第一 \\
+L 卡口 & --- & --- & $\sim\!184$（theatre of noise） & 用 $184$ 作广义代理 \\
+尼康 Z & $181$ & $159$ & --- & 第三方在增 \\
+富士 X & $149$ & $142$ & --- & APS-C 第三方很猛 \\
+M4/3 & $130$ & $146$ & --- & 存量深 \\
+佳能 RF & $104$ & $124$ & --- & AF 第三方偏薄 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%============================================================
+\section{统计图表}
+%============================================================
+
+\noindent
+以下图中取值为调研时点的\textbf{代表性约数}（见上表「图表取值」）；L 卡口广义目录采用 theatre of noise 全画幅宽口径列表 $\sim\!184$。
+
+%----- 图1 本家柱状图 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar,
+  bar width=22pt,
+  width=0.92\textwidth,
+  height=7.2cm,
+  ylabel={镜头支数（约）},
+  ymin=0, ymax=130,
+  symbolic x coords={L卡口,M4/3,索尼E,佳能RF,富士X,尼康Z},
+  xtick=data,
+  nodes near coords,
+  nodes near coords style={font=\scriptsize, /pgf/number format/fixed},
+  title={图 1\quad 本家 / 联盟原生镜头数量（约）},
+  title style={font=\small\bfseries},
+  grid=major,
+  grid style={dashed,gray!30},
+  tick label style={font=\scriptsize},
+]
+\addplot[fill=cL, draw=cL!70!black] coordinates {(L卡口,105)};
+\addplot[fill=cM43, draw=cM43!70!black] coordinates {(M4/3,82)};
+\addplot[fill=cSony, draw=cSony!70!black] coordinates {(索尼E,72)};
+\addplot[fill=cCanon, draw=cCanon!70!black] coordinates {(佳能RF,46)};
+\addplot[fill=cFuji, draw=cFuji!70!black] coordinates {(富士X,45)};
+\addplot[fill=cNikon, draw=cNikon!70!black] coordinates {(尼康Z,42)};
+\end{axis}
+\end{tikzpicture}
+\caption{仅比本家时，L 联盟（含 Sigma）与 M4/3 双本家领先；索尼本家仍厚；富士 XF/XC 与佳能 / 尼康本家同量级。}
+\end{figure}
+
+%----- 图2 双库分组柱 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar,
+  bar width=10pt,
+  width=0.95\textwidth,
+  height=7.5cm,
+  ylabel={镜头支数},
+  ymin=0, ymax=420,
+  enlarge x limits=0.18,
+  symbolic x coords={索尼E,L卡口,尼康Z,富士X,M4/3,佳能RF},
+  xtick=data,
+  legend style={at={(0.5,-0.18)},anchor=north,legend columns=2,font=\scriptsize},
+  title={图 2\quad 广义总目录：两库对照（L 用第三方列表代理）},
+  title style={font=\small\bfseries},
+  grid=major,
+  grid style={dashed,gray!30},
+  tick label style={font=\scriptsize},
+  nodes near coords,
+  nodes near coords style={font=\tiny, /pgf/number format/fixed},
+]
+\addplot[fill=cSony!85, draw=black!40] coordinates {
+  (索尼E,363) (L卡口,184) (尼康Z,181) (富士X,149) (M4/3,130) (佳能RF,104)
+};
+\addplot[fill=cBar2!70, draw=black!40] coordinates {
+  (索尼E,321) (L卡口,184) (尼康Z,159) (富士X,142) (M4/3,146) (佳能RF,124)
+};
+\legend{Camera Decision（L=184 代理）, Lensfinder（L=184 代理）}
+\end{axis}
+\end{tikzpicture}
+\caption{广义目录下索尼断层领先；L $\approx$ 尼康 Z；\textbf{富士 X 约 $140$--$150$}，夹在 Z 与 M4/3 之间，明显高于佳能 RF。}
+\end{figure}
+
+%----- 图3 本家 vs 第三方堆叠 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar stacked,
+  bar width=22pt,
+  width=0.92\textwidth,
+  height=7.8cm,
+  ylabel={镜头支数（约）},
+  ymin=0, ymax=420,
+  symbolic x coords={索尼E,L卡口,尼康Z,富士X,M4/3,佳能RF},
+  xtick=data,
+  legend style={at={(0.5,-0.16)},anchor=north,legend columns=2,font=\scriptsize},
+  title={图 3\quad 本家 / 联盟 vs 估算第三方（广义 $-$ 本家）},
+  title style={font=\small\bfseries},
+  grid=major,
+  grid style={dashed,gray!30},
+  tick label style={font=\scriptsize},
+]
+\addplot[fill=cMuted!90, draw=black!30] coordinates {
+  (索尼E,72) (L卡口,105) (尼康Z,42) (富士X,45) (M4/3,82) (佳能RF,46)
+};
+\addplot[fill=cSony!75, draw=black!30] coordinates {
+  (索尼E,291) (L卡口,79) (尼康Z,139) (富士X,104) (M4/3,48) (佳能RF,58)
+};
+\legend{本家 / 联盟约数, 估算第三方（广义总目录 $-$ 本家）}
+\end{axis}
+\end{tikzpicture}
+\caption{索尼的「多」主要来自第三方；富士本家中等，但第三方把总池抬到约 $150$；佳能本家占比高、第三方薄。}
+\end{figure}
+
+%----- 图4 第三方占比 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  bar width=14pt,
+  width=0.92\textwidth,
+  height=6.8cm,
+  xlabel={估算第三方占比（\%）},
+  xmin=0, xmax=105,
+  symbolic y coords={M4/3,L卡口,佳能RF,富士X,尼康Z,索尼E},
+  ytick=data,
+  nodes near coords={{\pgfmathprintnumber[fixed,precision=0]{\pgfplotspointmeta}\%}},
+  nodes near coords style={font=\scriptsize, anchor=west, xshift=3pt},
+  point meta=x,
+  title={图 4\quad 估算第三方占比 $=($广义 $-$ 本家$)\,/\,$广义},
+  title style={font=\small\bfseries},
+  grid=major,
+  grid style={dashed,gray!30},
+  tick label style={font=\small},
+  enlarge y limits=0.14,
+]
+\addplot[fill=cM43, draw=cM43!70!black] coordinates {(37,M4/3)};
+\addplot[fill=cL, draw=cL!70!black] coordinates {(43,L卡口)};
+\addplot[fill=cCanon, draw=cCanon!70!black] coordinates {(56,佳能RF)};
+\addplot[fill=cFuji, draw=cFuji!70!black] coordinates {(70,富士X)};
+\addplot[fill=cNikon, draw=cNikon!70!black] coordinates {(77,尼康Z)};
+\addplot[fill=cSony, draw=cSony!70!black] coordinates {(80,索尼E)};
+\end{axis}
+\end{tikzpicture}
+\caption{占比越高，越依赖第三方繁荣；索尼 / 尼康 / 富士最高一档，M4/3 与 L（Sigma 已算联盟原生）本家\,/\,联盟自给更强。}
+\end{figure}
+
+%----- 图5 年龄 vs 目录 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.92\textwidth,
+  height=7.2cm,
+  xlabel={卡口年龄（年至 2026，联盟按 2018 起算）},
+  ylabel={广义总目录（约）},
+  xmin=5, xmax=20,
+  ymin=50, ymax=400,
+  grid=major,
+  grid style={dashed,gray!30},
+  title={图 5\quad 卡口年龄 vs 广义镜头数量},
+  title style={font=\small\bfseries},
+  tick label style={font=\small},
+  only marks,
+  mark size=4pt,
+]
+\addplot[cSony, mark=*, only marks, mark size=5pt] coordinates {(16,363)};
+\node[above right, font=\scriptsize] at (axis cs:16,363) {索尼 E};
+\addplot[cM43, mark=square*, only marks, mark size=4.5pt] coordinates {(18,130)};
+\node[below, font=\scriptsize] at (axis cs:18,130) {M4/3};
+\addplot[cFuji, mark=oplus*, only marks, mark size=4.5pt] coordinates {(15,149)};
+\node[below right, font=\scriptsize] at (axis cs:15,149) {富士 X};
+\addplot[cNikon, mark=triangle*, only marks, mark size=5pt] coordinates {(8,181)};
+\node[above left, font=\scriptsize] at (axis cs:8,181) {尼康 Z};
+\addplot[cCanon, mark=diamond*, only marks, mark size=5pt] coordinates {(8,104)};
+\node[below right, font=\scriptsize] at (axis cs:8,104) {佳能 RF};
+\addplot[cL, mark=pentagon*, only marks, mark size=5pt] coordinates {(8,184)};
+\node[above, font=\scriptsize] at (axis cs:8,184) {L 卡口};
+\end{axis}
+\end{tikzpicture}
+\caption{同龄的 RF / Z / L（约 8 年）中，L 与 Z 广义目录明显高于 RF；富士（约 15 年）总池约 $150$，比更老的 M4/3 略高，靠第三方补足本家中等规模。}
+\end{figure}
+
+%============================================================
+\section{分卡口解读}
+%============================================================
+
+\subsection{索尼 E：数量冠军，选择成本也最高}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家齐全 + 第三方最开放 = 总目录断层领先（图 2--4）。
+  \item \textbf{含义：} 同一焦段常有多档价位；旅行、视频、人像都容易配齐。
+  \item \textbf{代价：} 「选哪个」决策成本高；需过滤营销噪音与质量参差。
+  \item \textbf{适合：} 要最大选择面、预算敏感、愿意混本家与第三方。
+\end{itemize}
+
+\subsection{尼康 Z：本家精、第三方在赶}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家与佳能同级偏少；广义目录已明显高于 RF（图 2），第三方占比高（图 4）。
+  \item \textbf{隐性库存：} FTZ 转接 F 卡口，老镜池极大。
+  \item \textbf{适合：} 认本家光学、可接受第三方补齐；长焦题材常被点名。
+\end{itemize}
+
+\subsection{佳能 RF：本家强、第三方受限}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家质量与特色规格突出；同龄卡口中广义目录最薄（图 5）。
+  \item \textbf{隐性库存：} EF–RF 转接体验好，但不计入上图原生数量。
+  \item \textbf{适合：} 绑定佳能生态、愿付本家溢价、或已有大量 EF。
+\end{itemize}
+
+\subsection{富士 X：本家有味道，外卖最近很卷}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家 XF/XC 约 $40$--$50$（图 1），与 RF/Z 本家同级；广义约 $140$--$150$（图 2），第三方占比约七成（图 4）。
+  \item \textbf{特点：} APS-C 专精、色彩与镜头一体；Sigma / Tamron / Viltrox 等近年把中端价位补得很满。
+  \item \textbf{边界：} 本表不含 \textbf{GFX G 卡口}（中画幅另开一桌）。
+  \item \textbf{适合：} 喜欢富士直出、街拍\,/\,人文、愿混本家「魔法头」与第三方性价比。
+\end{itemize}
+
+\subsection{M4/3：目录深、增量慢}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家柱很高（图 1），第三方占比相对低（图 4）；年龄最大但总量不追索尼（图 5）。
+  \item \textbf{适合：} 轻量、长等效、旅行；系统内挖性价比。
+  \item \textbf{提醒：} 画幅更小，丰富度不能抵消暗光\,/\,景深物理差异。
+\end{itemize}
+
+\subsection{L 卡口：联盟制改写「原生」}
+
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{丰富度画像：} 本家\,/\,联盟池厚（图 1）；广义与尼康同量级（图 2）；Sigma 计入联盟后「第三方占比」看起来低于索尼（图 4），实为结构不同。
+  \item \textbf{适合：} 全画幅 + 跨品牌镜头池 + 视频友好机身。
+\end{itemize}
+
+%============================================================
+\section{各卡口经典镜头罗列}
+%============================================================
+
+\noindent
+下列为各系统里常被当作「名片」的镜头——本家旗舰、性价比经典与第三方代表都尽量多列几支。
+语气略带吐槽；\textbf{经典 $\neq$ 唯一最优}，但够你吹一年。
+
+\subsection{索尼 E / FE：选择困难症套餐}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+变焦三剑客
+  & FE $16$--$35$ / $24$--$70$ / $70$--$200$ GM II & 当代卷王编队 \\
+定焦 GM
+  & $35$/$50$/$85$ GM；$135$\,mm $f/1.8$ GM & 街拍到暴力中长焦 \\
+情怀 / 轻便
+  & $55$\,mm $f/1.8$ ZA；$20$\,mm $f/1.8$ G & 老钱小标头 + 超广清醒剂 \\
+第三方卷王
+  & Tamron $28$--$75$ G2；Sigma $24$--$70$/$85$ Art & 穷人也配 $f/2.8$ / 装本家 \\
+手动德味
+  & Batis / Loxia 系 & 装文艺专用入口 \\
+APS-C 常客
+  & E $11$\,mm $f/1.8$；Sigma $16$/$30$/$56$ $f/1.4$ & 裁幅机也能吃得很香 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{尼康 Z：冷静狠人套餐}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+$f/1.8$ S 线
+  & $20$/$35$/$50$/$85$\,mm $f/1.8$ S & 平价款打出旗舰脸 \\
+大光圈 S
+  & $50$/$85$\,mm $f/1.2$ S & 预算充足的最终形态 \\
+变焦三剑客
+  & $14$--$24$ / $24$--$70$ / $70$--$200$ S & 锐到怀疑人生 \\
+长焦神器
+  & $400$/$4.5$；$600$/$6.3$ PF；$800$/$6.3$ PF & 野鸟剧本拉满 \\
+挂机饼干
+  & $26$\,mm $f/2.8$；$40$\,mm $f/2$ & 出门像没带相机 \\
+遗产技能
+  & FTZ + 经典 F 卡口老镜 & 衣柜古董继续打工 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{佳能 RF：本家私房菜}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+独特规格
+  & $28$--$70$\,mm $f/2$ L；$24$--$105$\,mm $f/2.8$ L Z & 隔壁看呆系列 \\
+L 三剑客
+  & $15$--$35$ / $24$--$70$ / $70$--$200$ L & 短镜筒 $70$--$200$ 很能打 \\
+极致定焦
+  & $50$/$85$\,mm $f/1.2$ L（含 DS） & 虚化与钱包双蒸发 \\
+平民甜品
+  & $50$\,mm $f/1.8$；$35$\,mm $f/1.8$ Macro；$16$\,mm $f/2.8$ & 便宜、出片、别嫌弃 \\
+长焦路径
+  & $100$--$500$ L；$600$/$800$\,mm $f/11$ & 野鸟万金油 / 穷人超长焦 \\
+极端超广
+  & $10$--$20$\,mm $f/4$ L & 透视夸张爱好者福音 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{M4/3：轻装刺客套餐}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+旅行双镜
+  & $12$--$40$ / $40$--$150$ PRO；$12$--$35$/$35$--$100$ $f/2.8$ & 等效长还不压肩 \\
+大光圈定焦
+  & $25$/$45$\,mm $f/1.2$ PRO；$75$\,mm $f/1.8$ & 小而美 + 不讲武德 \\
+徕卡 DG
+  & $25$\,mm $f/1.4$；$42.5$\,mm $f/1.2$;$9$\,mm $f/1.7$ & 标头 / 人像 / 暗光超广 \\
+超广变焦
+  & $8$--$18$\,mm；$7$--$14$ PRO；$10$--$25$\,mm $f/1.7$ & 构图自由到重量劝退 \\
+入门神器
+  & $20$\,mm $f/1.7$；$45$\,mm $f/1.8$;$14$--$42$ 电动饼 & 入坑与挂机常客 \\
+远摄彩蛋
+  & $100$--$400$ / $75$--$300$ 等 & 等效焦距吓人一跳 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{L 卡口：三家拼桌套餐}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+Sigma 准本家
+  & $24$--$70$ Art；$35$\,mm $f/1.2$ Art;$85$ Art & 联盟光学门面 \\
+Sigma 美学
+  & I 系列 $35$/$50$\,mm $f/2$；$45$\,mm $f/2.8$ C & 金属小定焦会穿搭 \\
+松下 S Pro
+  & $50$\,mm $f/1.4$；$24$--$70$/$70$--$200$ $f/2.8$ & 视频友好不翻车 \\
+松下轻便
+  & $20$--$60$；$18$--$40$；$24$--$60$ $f/2.8$ & 套机头里的清醒剂 \\
+徕卡 SL
+  & APO-Summicron-SL $35$/$50$/$75$/$90$ & 钱包检测仪 \\
+徕卡变焦
+  & Vario-Elmarit-SL $24$--$70$ 等 & 体面旅行请刷卡 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{富士 X：色彩魔法 + 外卖卷王}
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+类别 & 代表镜头 & 一句话 \\
+\midrule
+魔法定焦
+  & XF $35$\,mm $f/1.4$；XF $23$\,mm $f/1.4$/$2$ & 街拍圣经，直出党信仰 \\
+人像旗帜
+  & XF $56$\,mm $f/1.2$；XF $50$\,mm $f/1.0$ & 虚化拉满，钱包也拉满 \\
+变焦双雄
+  & XF $16$--$55$ / $50$--$140$\,mm $f/2.8$ & APS-C 上的正经工作镜 \\
+挂机小糖
+  & XF $27$\,mm；XF $18$--$55$；XC $15$--$45$ & 出门最轻的那套剧本 \\
+超广 / 长焦
+  & XF $8$\,mm；$10$--$24$；$70$--$300$/$150$--$600$ & 构图夸张到野鸟劝退 \\
+第三方
+  & Sigma $18$--$50$；Viltrox $13$/$23$/$56$/$75$ & 性价比把本家按在地上摩擦 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.5em}
+\noindent\textit{读表提示：}
+索尼经典＝本家 GM + 第三方双轨；尼康＝S 线 $f/1.8$ 与长焦 PF；佳能＝独特规格私房菜；M4/3＝轻量与等效焦距；L＝很大一部分写着 Sigma；富士＝本家「魔法头」+ 近年外卖狂飙。
+
+%============================================================
+\section{开放度与「有效丰富度」}
+%============================================================
+
+仅看本家数量会低估索尼；仅看总目录会把大量手动小众头算进去。下表为主观档位（$5$=优）：
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+维度（$5$=优） & 索尼 E & 尼康 Z & 佳能 RF & 富士 X & M4/3 & L 卡口 \\
+\midrule
+本家\,/\,联盟覆盖 & $4.5$ & $4$ & $4$ & $4.5$ & $4.5$ & $4.5$ \\
+AF 第三方选择 & $\mathbf{5}$ & $4$ & $2$ & $4.5$ & $4$ & $4.5$ \\
+价位带完整度 & $\mathbf{5}$ & $4$ & $3$ & $4.5$ & $4.5$ & $4$ \\
+二手\,/\,流通 & $\mathbf{5}$ & $3.5$ & $3$ & $4$ & $\mathbf{5}$ & $3.5$ \\
+近年增量势头 & $4.5$ & $4.5$ & $4$ & $4.5$ & $2.5$ & $4.5$ \\
+\midrule
+综合有效丰富度 & \textbf{最强} & 强且上升 & 本家强\,总池窄 & 本家香\,外卖猛 & 存量很强 & 联盟制强 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%----- 图6 分组评分 -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar,
+  bar width=4pt,
+  width=0.98\textwidth,
+  height=7.8cm,
+  ylabel={主观分（满分 5）},
+  ymin=0, ymax=5.8,
+  enlarge x limits=0.12,
+  symbolic x coords={本家覆盖,AF第三方,价位带,二手流通,增量势头},
+  xtick=data,
+  x tick label style={font=\scriptsize, rotate=15, anchor=east},
+  legend style={at={(0.5,-0.24)},anchor=north,legend columns=3,font=\tiny},
+  title={图 6\quad 有效丰富度五维评分（分组柱状）},
+  title style={font=\small\bfseries},
+  grid=major,
+  grid style={dashed,gray!30},
+  tick label style={font=\scriptsize},
+]
+\addplot[fill=cSony, draw=black!20] coordinates {
+  (本家覆盖,4.5) (AF第三方,5) (价位带,5) (二手流通,5) (增量势头,4.5)};
+\addplot[fill=cNikon, draw=black!20] coordinates {
+  (本家覆盖,4) (AF第三方,4) (价位带,4) (二手流通,3.5) (增量势头,4.5)};
+\addplot[fill=cCanon, draw=black!20] coordinates {
+  (本家覆盖,4) (AF第三方,2) (价位带,3) (二手流通,3) (增量势头,4)};
+\addplot[fill=cFuji, draw=black!20] coordinates {
+  (本家覆盖,4.5) (AF第三方,4.5) (价位带,4.5) (二手流通,4) (增量势头,4.5)};
+\addplot[fill=cM43, draw=black!20] coordinates {
+  (本家覆盖,4.5) (AF第三方,4) (价位带,4.5) (二手流通,5) (增量势头,2.5)};
+\addplot[fill=cL, draw=black!20] coordinates {
+  (本家覆盖,4.5) (AF第三方,4.5) (价位带,4) (二手流通,3.5) (增量势头,4.5)};
+\legend{索尼E,尼康Z,佳能RF,富士X,M4/3,L卡口}
+\end{axis}
+\end{tikzpicture}
+\caption{索尼五维较均衡且偏高；佳能短板在 AF 第三方；M4/3 短板在增量势头；富士在本家味道与第三方增量上较均衡。}
+\end{figure}
+
+%----- 图7 雷达（极坐标折线） -----
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{polaraxis}[
+  width=10.5cm,
+  height=10.5cm,
+  xmin=0, xmax=360,
+  ymin=0, ymax=5,
+  ytick={1,2,3,4,5},
+  xtick={0,72,144,216,288},
+  xticklabels={本家覆盖,AF第三方,价位带,二手流通,增量势头},
+  xticklabel style={font=\scriptsize},
+  yticklabel style={font=\scriptsize},
+  grid=both,
+  minor ytick={0.5,1.5,2.5,3.5,4.5},
+  title={图 7\quad 有效丰富度雷达对比（五维）},
+  title style={font=\small\bfseries},
+  legend style={at={(0.5,-0.14)},anchor=north,legend columns=3,font=\scriptsize},
+]
+% 顺序：0本家, 72 AF, 144 价位, 216 二手, 288 增量, 再回到本家
+\addplot[cSony, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4.5) (72,5) (144,5) (216,5) (288,4.5) (360,4.5)};
+\addplot[cNikon, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4) (72,4) (144,4) (216,3.5) (288,4.5) (360,4)};
+\addplot[cCanon, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4) (72,2) (144,3) (216,3) (288,4) (360,4)};
+\addplot[cFuji, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4.5) (72,4.5) (144,4.5) (216,4) (288,4.5) (360,4.5)};
+\addplot[cM43, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4.5) (72,4) (144,4.5) (216,5) (288,2.5) (360,4.5)};
+\addplot[cL, thick, mark=*, mark size=1.5pt] coordinates {
+  (0,4.5) (72,4.5) (144,4) (216,3.5) (288,4.5) (360,4.5)};
+\legend{索尼E,尼康Z,佳能RF,富士X,M4/3,L卡口}
+\end{polaraxis}
+\end{tikzpicture}
+\caption{雷达图同一套评分：索尼外轮廓最大；佳能在「AF 第三方」方向明显内凹；M4/3 在「增量」方向内凹；富士轮廓较圆。}
+\end{figure}
+
+%============================================================
+\section{决策速查}
+%============================================================
+
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lp{9.8cm}@{}}
+\toprule
+你的优先级 & 更偏向 \\
+\midrule
+要最多镜头与最多价位选择 & \textbf{索尼 E} \\
+要跨品牌共用、Sigma 当主力光学 & \textbf{L 卡口} \\
+要轻量系统 + 已有大量成熟镜头 & \textbf{M4/3} \\
+要 APS-C + 直出色彩 + 本家魔法头 & \textbf{富士 X} \\
+认本家光学、长焦\,/\,可转接老镜 & \textbf{尼康 Z}（+ FTZ） \\
+已有佳能 EF 或只要本家 RF 体验 & \textbf{佳能 RF}（+ EF 转接） \\
+最在意「原生 AF 第三方」 & 索尼 E $>$ 富士 X $\approx$ L $\approx$ 尼康 Z $\gg$ 佳能 RF \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%============================================================
+\section{结论}
+%============================================================
+
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{论总数量：索尼 E 断层第一}（广义约 $300+$），图 2--3 最直观。
+  \item \textbf{论本家\,/\,联盟池：} L 与 M4/3 厚；富士 / RF / Z 本家接近（图 1）。
+  \item \textbf{论富士定位：} 广义约 $140$--$150$，夹在尼康 Z 与 M4/3 之间；第三方近年把中端价位补得很满（图 2、4）。
+  \item \textbf{论开放策略：} 索尼第三方占比最高；佳能同龄卡口中目录最薄（图 4--5）。
+  \item \textbf{论存量 vs 增量：} M4/3 二手与本家强，增量分最低（图 6--7）。
+  \item \textbf{数量不是唯一：} 缺的那支头、转接可否接受、画幅与体积，往往比「多 50 支用不到的镜头」更重要。
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\textbf{一句话总结：}
+要选择面——\textbf{索尼 E}；要联盟制全画幅光学池——\textbf{L}；要轻量成熟目录——\textbf{M4/3}；要 APS-C 色彩与魔法头——\textbf{富士 X}；要本家精耕且第三方在增——\textbf{尼康 Z}；要本家主导、第三方少——\textbf{佳能 RF}。
+
+\vspace{1em}
+\noindent\textit{数据说明与来源：}
+Camera Decision、Lensfinder、ISO3200、Gearorbit、L-Mount Forum / Fstoppers / B\&H / theatre of noise、Fuji X 镜头列表专题；
+图表取区间中位约数，L 广义目录代理为 $\sim\!184$。
+原始汇总见 \texttt{lens\_counts.csv}。统计随新品持续变动。
+
+\end{document}

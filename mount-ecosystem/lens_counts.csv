@@ -1,0 +1,7 @@
+mount,display_name,sensor_formats,launched,first_party_approx,alliance_or_first_party_note,cameradecision_total,lensfinder_total,third_party_af_openness,notes,as_of
+Sony_E,索尼 E（含 FE / APS-C E）,全画幅+APS-C,2010,~70–75（索尼本家，Gearorbit 早期 2026 约 72）,仅索尼本家,363,321,极高（协议开放；Sigma/Tamron/Viltrox 等）,第三方总数常被估为 200+,2026-07
+Nikon_Z,尼康 Z（含 FX / DX）,全画幅+APS-C,2018,~36–48（ISO3200：41+7；Gearorbit 约 36）,仅尼康本家,181,159,中高（2023 后明显放开）,可通过 FTZ 使用大量 F 卡口老镜,2026-07
+Canon_RF,佳能 RF（含 RF / RF-S）,全画幅+APS-C,2018,~38–55（ISO3200：48+7；Gearorbit 约 38）,仅佳能本家,104,124,低（全画幅原生 AF 第三方长期受限；RF-S 略松）,可通过 EF–RF 转接大量 EF,2026-07
+M43,微型四分之三 M4/3,M4/3（约 2× 裁切）,2008,~80+（松下+OM/奥林巴斯合计）,双品牌本家,130,146,高（成熟开放；近年新品节奏放缓）,历史最长的无反卡口之一；二手盘深,2026-07
+L_mount,L 卡口（Leica L）,全画幅+APS-C,2014/2018联盟,~90–120+ 联盟原生（Leica+Panasonic+Sigma 等；论坛 2025-03 约 90；Fstoppers 2026 初 120+）,联盟成员视为「原生」,—,—（theatre of noise 全画幅列表 2026-07 约 184 含更广口径）,高（Sigma 为联盟核心；Samyang/Viltrox 等加入）,跨品牌共用卡口是最大结构差异,2026-07
+Fuji_X,富士 X（XF / XC）,APS-C,2011,~40–50（Fujinon XF/XC 本家；在售约 35–40+，含停产约 45 上下）,仅富士本家（不含 GFX G 卡口）,149,142,高（Sigma/Tamron/Viltrox/Meike 等近年爆发；手动头极多）,2011 起 APS-C 长期深耕；色彩与镜头一体是卖点；GF 为中画幅另卡口,2026-07
